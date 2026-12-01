@@ -22,9 +22,8 @@ GymTracker helps people plan workouts, log training and follow their progress al
 
 <p align="center"><img src="assets/screens/landing-desktop.webp" width="88%" alt="Landing page on desktop"></p>
 <p align="center"><img src="assets/screens/dashboard-desktop.webp" width="88%" alt="Dashboard with training volume, muscle groups and yearly activity"></p>
-<p align="center">
-  <img src="assets/screens/workout-desktop.webp" width="49%" alt="Workout in progress"> <img src="assets/screens/weighing-dark-desktop.webp" width="49%" alt="Dark mode weight tracking">
-</p>
+<p align="center"><img src="assets/screens/workout-desktop.webp" width="88%" alt="Workout in progress"></p>
+<p align="center"><img src="assets/screens/weighing-dark-desktop.webp" width="88%" alt="Dark mode weight tracking"></p>
 <p align="center">
   <img src="assets/screens/dashboard-mobile.webp" width="30%" alt="Mobile dashboard">
   <img src="assets/screens/workout-mobile.webp" width="30%" alt="Mobile workout in progress">
