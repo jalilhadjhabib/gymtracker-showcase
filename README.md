@@ -20,19 +20,19 @@ GymTracker helps people plan workouts, log training and follow their progress al
 
 ## Screenshots
 
-<p align="center"><img src="assets/screens/landing-desktop.webp" width="88%" alt="Landing page on desktop"></p>
-<p align="center"><img src="assets/screens/dashboard-desktop.webp" width="88%" alt="Dashboard with training volume, muscle groups and yearly activity"></p>
-<p align="center"><img src="assets/screens/workout-desktop.webp" width="88%" alt="Workout in progress"></p>
-<p align="center"><img src="assets/screens/weighing-dark-desktop.webp" width="88%" alt="Dark mode weight tracking"></p>
+<p align="center"><img src="assets/screens/gym-landing-desktop.webp" width="88%" alt="Landing page on desktop"></p>
+<p align="center"><img src="assets/screens/gym-dashboard-desktop.webp" width="88%" alt="Dashboard with training volume, muscle groups and yearly activity"></p>
+<p align="center"><img src="assets/screens/gym-workout-desktop.webp" width="88%" alt="Workout in progress"></p>
+<p align="center"><img src="assets/screens/gym-weighing-dark-desktop.webp" width="88%" alt="Dark mode weight tracking"></p>
 <p align="center">
-  <img src="assets/screens/dashboard-mobile.webp" width="30%" alt="Mobile dashboard">
-  <img src="assets/screens/workout-mobile.webp" width="30%" alt="Mobile workout in progress">
-  <img src="assets/screens/meal-plan-mobile.webp" width="30%" alt="Mobile meal plan">
+  <img src="assets/screens/gym-dashboard-mobile.webp" width="30%" alt="Mobile dashboard">
+  <img src="assets/screens/gym-workout-mobile.webp" width="30%" alt="Mobile workout in progress">
+  <img src="assets/screens/gym-meal-plan-mobile.webp" width="30%" alt="Mobile meal plan">
 </p>
 <p align="center">
-  <img src="assets/screens/dashboard-dark-mobile.webp" width="30%" alt="Mobile dark mode dashboard">
-  <img src="assets/screens/dashboard-ar-mobile.webp" width="30%" alt="Arabic dashboard on mobile, right-to-left">
-  <img src="assets/screens/sleep-mobile.webp" width="30%" alt="Mobile sleep">
+  <img src="assets/screens/gym-dashboard-dark-mobile.webp" width="30%" alt="Mobile dark mode dashboard">
+  <img src="assets/screens/gym-dashboard-ar-mobile.webp" width="30%" alt="Arabic dashboard on mobile, right-to-left">
+  <img src="assets/screens/gym-sleep-mobile.webp" width="30%" alt="Mobile sleep">
 </p>
 
 <sub>All screenshots show a fictional demo account (Alex Martin) with synthetic data.</sub>
